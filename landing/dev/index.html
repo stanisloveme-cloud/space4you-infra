@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space4You - Портфолио проектов [DEV]</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #ffffff;
+            color: #2d2d2d;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .dev-badge {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #ff5722;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 15px rgba(255, 87, 34, 0.4);
+        }
+
+        .container {
+            text-align: center;
+            max-width: 800px;
+        }
+
+        .logo {
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 40px;
+            filter: drop-shadow(0 10px 30px rgba(255, 131, 0, 0.3));
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ff8300;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #666666;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        .projects {
+            margin-top: 60px;
+        }
+
+        .projects h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #ff8300;
+        }
+
+        .project-link {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            background: rgba(255, 131, 0, 0.1);
+            border: 2px solid #ff8300;
+            border-radius: 10px;
+            color: #ff8300;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .project-link:hover {
+            background: #ff8300;
+            color: #1e1e1e;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 131, 0, 0.3);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+            .logo {
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dev-badge">DEV ENVIRONMENT</div>
+
+    <div class="container">
+        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8dGV4dCB4PSI1MCUiIHk9IjUwJSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjcwIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPgogICAgPHRzcGFuIGZpbGw9IiMyZDJkMmQiPlNQQUNFIDwvdHNwYW4+CiAgICA8dHNwYW4gZmlsbD0iI0ZGODMwMCI+NFU8L3RzcGFuPgogIDwvdGV4dD4KPC9zdmc+"
+            alt="Space4You Logo" class="logo">
+
+        <h1>DEV - Тестовая среда</h1>
+        <p>
+            Это тестовая версия сайта. Используется для проверки новых функций
+            перед публикацией в производственной среде.
+        </p>
+
+        <div class="projects">
+            <h2>Активные проекты:</h2>
+            <a href="https://devprd.space4you.ru" class="project-link">PRD Agent (Dev)</a>
+        </div>
+    </div>
+</body>
+
+</html>
